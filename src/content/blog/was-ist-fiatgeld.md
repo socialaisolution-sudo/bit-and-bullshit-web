@@ -10,6 +10,8 @@ image: "../../assets/mascots/was-ist-fiatgeld.webp"
 imageAlt: 'Infografik: Fiatgeld ist Geld ohne inneren Wert, nicht durch Gold oder Silber gedeckt, sein Wert entsteht allein aus Vertrauen und Akzeptanz. Eine Kette in fünf Schritten zeigt, wie es entsteht — der Staat braucht Geld, die Zentralbank schafft es aus dem Nichts, der Staat gibt es aus, wir nutzen es, dadurch hat es Wert. Als Problem genannt: Zentralbanken können unbegrenzt drucken, mehr Geld bedeutet weniger Kaufkraft, Inflation zehrt Erspartes auf; daneben ein 100-Euro-Schein heute und zerfallend in zehn Jahren. Rechts Pete mit brennendem Geldschein über einer Tonne mit der Aufschrift „Fiat System“'
 ---
 
+> **Ausführlich erklärt auf bitcoinaera.de:** Die nüchterne Definition, die Geschichte und den Unterschied zu Bitcoin findest du unter [Was ist Fiatgeld?](https://bitcoinaera.de/glossar/fiatgeld/) und, wie Zentralbanken es schaffen, unter [Fiatgeld & Zentralbanken](https://bitcoinaera.de/geldsystem/fiatgeld-zentralbanken/). Hier gibt es die Kurzfassung mit Bullshit-Check.
+
 Ok, mal ganz ehrlich hingeschaut: Der 50-Euro-Schein in deiner Tasche ist… bedrucktes Baumwollpapier. Das war's. Der reine Materialwert liegt bei ein paar Cent. Den ganzen Rest, die vollen 50 Euro, gibt ihm nur eine einzige Sache: dein Vertrauen, dass der Schein auch morgen noch was wert ist.
 
 Es gibt sogar ein Wort dafür: Fiatgeld. Kommt aus dem Lateinischen, „fiat“ heißt „es werde“. Also Geld, das per Ansage aus dem Nichts entsteht. Kein Gold dahinter, keine Deckung, nichts Physisches. Nur die Ansage „ab jetzt ist das Geld“ — und alle machen mit.

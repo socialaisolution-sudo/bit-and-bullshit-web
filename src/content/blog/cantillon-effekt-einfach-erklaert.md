@@ -21,6 +21,8 @@ quellen:
     url: "https://www.ecb.europa.eu/pub/economic-research/resbull/2019/html/ecb.rb190129.en.html"
 ---
 
+> **Ausführlich erklärt auf bitcoinaera.de:** Die lange Fassung mit Beispiel von der Zentralbank bis zum Lohn steht unter [Cantillon-Effekt einfach erklärt](https://bitcoinaera.de/geldsystem/cantillon-effekt/). Hier gibt es die Kurzfassung mit Bullshit-Check.
+
 Du gehst arbeiten, legst was zur Seite, machst eigentlich alles richtig. Und trotzdem reicht dein Geld jedes Jahr ein Stück weniger weit. Das hat einen Namen, den kaum einer kennt: der Cantillon-Effekt. Dahinter steckt eine einzige Frage — wer bekommt das neue Geld zuerst?
 
 Fangen wir ehrlich an. Hinter dem Effekt steckt kein geheimer Plan und kein Hinterzimmer. Beschrieben hat ihn der Bankier Richard Cantillon schon um 1730, gedruckt wurde sein Buch erst 1755. Seine Beobachtung: Neues Geld landet nicht bei allen gleichzeitig. Es sickert durch die Wirtschaft, und wer nah an der Quelle sitzt, gibt es zuerst aus.
