@@ -1,6 +1,6 @@
 {
  "name": "Wiesn-Maß-Index",
- "erzeugt": "2026-11-23",
+ "erzeugt": "2026-12-07",
  "quellen": [
   {
    "text": "Landeshauptstadt München, Open Data: Oktoberfest Bierpreise (Durchschnitt der Festzelte, 1 Maß), Lizenz dl-by-de 2.0",
@@ -9,7 +9,7 @@
   {
    "text": "Eurostat, Verbraucherpreisindex Deutschland, Bier (prc_hicp_minr, CP0213)",
    "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table",
-   "stand": "2026-11-18"
+   "stand": "2026-12-01"
   },
   {
    "text": "Eurostat, Arbeitskostenindex Deutschland, Bruttolöhne je Stunde (lc_lci_r2_q)",
@@ -223,74 +223,56 @@
    "jahr": 2016,
    "euro": 10.57,
    "bier_index": 101.0,
-   "lohn_index": 89.35,
-   "btc_eur": 544.96,
-   "sats": 1939591
+   "lohn_index": 89.35
   },
   {
    "jahr": 2017,
    "euro": 10.87,
    "bier_index": 101.65,
-   "lohn_index": 92.25,
-   "btc_eur": 3664.31,
-   "sats": 296645
+   "lohn_index": 92.25
   },
   {
    "jahr": 2018,
    "euro": 11.3,
    "bier_index": 105.17,
-   "lohn_index": 94.95,
-   "btc_eur": 5699.56,
-   "sats": 198261
+   "lohn_index": 94.95
   },
   {
    "jahr": 2019,
    "euro": 11.71,
    "bier_index": 107.05,
-   "lohn_index": 97.83,
-   "btc_eur": 7620.95,
-   "sats": 153655
+   "lohn_index": 97.83
   },
   {
    "jahr": 2022,
    "euro": 13.45,
    "bier_index": 113.67,
-   "lohn_index": 105.05,
-   "btc_eur": 19927.16,
-   "sats": 67496
+   "lohn_index": 105.05
   },
   {
    "jahr": 2023,
    "euro": 14.33,
    "bier_index": 127.23,
-   "lohn_index": 109.83,
-   "btc_eur": 25454.03,
-   "sats": 56298
+   "lohn_index": 109.83
   },
   {
    "jahr": 2024,
    "euro": 14.9,
    "bier_index": 131.17,
-   "lohn_index": 115.42,
-   "btc_eur": 56539.84,
-   "sats": 26353
+   "lohn_index": 115.42
   },
   {
    "jahr": 2025,
    "euro": 15.33,
    "bier_index": 134.11,
-   "lohn_index": 119.95,
-   "btc_eur": 97151.01,
-   "sats": 15780
+   "lohn_index": 119.95
   },
   {
    "jahr": 2026,
    "euro": 15.61,
    "quelle": "https://www.muenchen.de/veranstaltungen/oktoberfest/bier-preise-2026-wiesn-mass",
    "bier_index": null,
-   "lohn_index": null,
-   "btc_eur": 73591.0,
-   "sats": 21212
+   "lohn_index": null
   }
  ]
 }
