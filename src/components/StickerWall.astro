@@ -8,11 +8,11 @@ interface Props {
 const { limit = 9 } = Astro.props;
 
 const all = await getCollection("blog");
-const featured = all.filter((p) => p.data.featured);
-const rest = all
-  .filter((p) => !p.data.featured)
-  .sort((a, b) => a.data.order - b.data.order);
-const posts = [...featured, ...rest].slice(0, limit);
+/* Neueste zuerst: Wer wiederkommt, soll auf der Startseite etwas Neues sehen. */
+const posts = all
+  .filter((p) => !p.data.draft)
+  .sort((a, b) => b.data.order - a.data.order)
+  .slice(0, limit);
 
 /* Farbton je Cluster. Die Namen kommen aus der zentralen Kategorienliste,
    nur die Sticker-Tönung ist hier lokal — sie gibt es nur an dieser Wand. */

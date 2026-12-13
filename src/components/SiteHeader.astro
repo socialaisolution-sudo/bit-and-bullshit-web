@@ -7,7 +7,6 @@ const isActive = (href: string) =>
   href === "/" ? pathname === "/" : pathname.startsWith(href);
 
 const links = [
-  { href: "/", label: "Start" },
   { href: "/ratgeber/", label: "Ratgeber" },
   { href: "/snippets/", label: "Snippets" },
   { href: "/comic/", label: "Comic" },
@@ -15,13 +14,12 @@ const links = [
   { href: "/bullshitmelder/", label: "Bullshitmelder" },
   { href: "/ueber-uns/", label: "Über" },
   { href: "/sammelkarten/", label: "Sammelkarten" },
-  { href: "/sticker/", label: "Sticker" },
 ];
 ---
 
 <header class="border-b border-white/10">
   <nav class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-5">
-    <a href="/" class="display text-xl tracking-tight">
+    <a href="/" class="display shrink-0 whitespace-nowrap text-xl tracking-tight">
       Bit <span class="text-orange">&amp;</span> Bullshit
     </a>
     <div class="flex items-center gap-3 sm:gap-6">

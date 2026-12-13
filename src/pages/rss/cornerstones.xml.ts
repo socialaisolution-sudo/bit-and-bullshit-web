@@ -23,7 +23,7 @@ export const GET: APIRoute = async ({ site }) => {
   return feed({
     titel: "Bit & Bullshit — Ratgeber",
     beschreibung:
-      "Die langen Texte: fünf Ratgeber zu Bitcoin, Geld und den Denkfehlern drumherum. Je fünf Teile, die aufeinander aufbauen.",
+      "Die langen Texte: Ratgeber zu Bitcoin, Geld und den Denkfehlern drumherum. Mehrere Teile, die aufeinander aufbauen.",
     selbst: "/rss/cornerstones.xml",
     site: site ?? new URL("https://bitandbullshit.com"),
     eintraege,
