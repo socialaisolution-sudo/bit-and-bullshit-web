@@ -1,6 +1,6 @@
 {
  "name": "Wiesn-Maß-Index",
- "erzeugt": "2026-12-14",
+ "erzeugt": "2026-12-21",
  "quellen": [
   {
    "text": "Landeshauptstadt München, Open Data: Oktoberfest Bierpreise (Durchschnitt der Festzelte, 1 Maß), Lizenz dl-by-de 2.0",
@@ -9,7 +9,7 @@
   {
    "text": "Eurostat, Verbraucherpreisindex Deutschland, Bier (prc_hicp_minr, CP0213)",
    "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table",
-   "stand": "2026-12-01"
+   "stand": "2026-12-17"
   },
   {
    "text": "Eurostat, Arbeitskostenindex Deutschland, Bruttolöhne je Stunde (lc_lci_r2_q)",
@@ -191,9 +191,7 @@
    "jahr": 2012,
    "euro": 9.41,
    "bier_index": 94.53,
-   "lohn_index": 82.42,
-   "btc_eur": 9.45,
-   "sats": 99567349
+   "lohn_index": 82.42
   },
   {
    "jahr": 2013,
@@ -207,9 +205,7 @@
    "jahr": 2014,
    "euro": 9.98,
    "bier_index": 98.64,
-   "lohn_index": 85.45,
-   "btc_eur": 310.81,
-   "sats": 3210983
+   "lohn_index": 85.45
   },
   {
    "jahr": 2015,
@@ -239,17 +235,13 @@
    "jahr": 2018,
    "euro": 11.3,
    "bier_index": 105.17,
-   "lohn_index": 94.95,
-   "btc_eur": 5699.56,
-   "sats": 198261
+   "lohn_index": 94.95
   },
   {
    "jahr": 2019,
    "euro": 11.71,
    "bier_index": 107.05,
-   "lohn_index": 97.83,
-   "btc_eur": 7620.95,
-   "sats": 153655
+   "lohn_index": 97.83
   },
   {
    "jahr": 2022,
